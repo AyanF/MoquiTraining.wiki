@@ -12,6 +12,13 @@ Hypertext Transfer Protocol (HTTP) is an application-layer protocol for transmit
 4. Unable to post data 
 5. Unable to ask for information
 
+#### After development of HTTP 0.9 
+1. User agent changed (telnet to browser)
+2. Target audience changed 
+3. Network scale grew
+4. Change of content requirement 
+5. Use Cases evolved 
+
 ### HTTP 1.0
 
 1. Mime Compatible
