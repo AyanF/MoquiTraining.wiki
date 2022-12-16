@@ -23,3 +23,6 @@ Hypertext Transfer Protocol (HTTP) is an application-layer protocol for transmit
 
 1. Mime Compatible
 2. Headers
+
+ ### References
+https://www.rfc-editor.org/rfc/rfc1123
