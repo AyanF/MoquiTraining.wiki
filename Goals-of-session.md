@@ -12,6 +12,8 @@
 - Define a framework 
 - Identify new problem in existing solution
 - How to communicate and solve problems
+- Identifying tools from problem solving
+- 
  
 
  
