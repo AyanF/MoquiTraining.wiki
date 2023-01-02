@@ -5,4 +5,4 @@ Hans Peter Luhn invented Hashing. He was a conscientious scientist in IBM resear
 James Perry and Malcolm Dyson brought a problem to this department of IBM in 1947. The challenge was to search chemical compounds that had been stored in coded form. This was the first Luhn was introduced to the experimenting field of information and documentation science. He used to provide solutions, but at that time the available machines also had their limitations. He then had to find new methods to overcome these limitations. And the 1950s came which was the ‘computer age’. Luhn had started spending a great deal amount of time on the challenges of the information retrieval system. In 1953 Luhn had the idea to put all the information in a bucket. He predicted that this would make searching faster. And this information can consist of numbers as well as text. Luhn’s invention was further shaped and modified by scientists of the coming generation. Hashing algorithms today have become essential, especially in cryptography, cloud service, textual tools, data-intensive research, etc. The two other great inventions of Luhn are KWIC and SDI systems.
 
 
-### Definition
+### The Story 
