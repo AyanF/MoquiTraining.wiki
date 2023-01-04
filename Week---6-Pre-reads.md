@@ -57,6 +57,17 @@ and should also respond despite node crash.
 
 - In case of failure of one machine, whole system goes down  
 
+### Types
+- Active
+Many servers
+High resourde 
+
+- Passive
+One server
+Linearization
+
+Late response in failure
+
 ### Property
 
 ### Use Case
