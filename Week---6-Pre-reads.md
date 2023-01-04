@@ -45,6 +45,10 @@ locations (3). This copying of data ensures
 that this data is always available; secondly, it
 provides fault tolerance
 
+When building
+a fault-tolerant service with replicated data and functionality, the service should produce
+the same results as a non-replicated service
+and should also respond despite node crash. 
 
 ### Problem Statement
 - When a dsitributed system is implemented with a database, it was unable to survive crashes and certain data was missing or absent when user tried to access it.
