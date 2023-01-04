@@ -1,4 +1,4 @@
-### Origin
+### The Story
 Since the inception of modern computers in
 1945, until about 1985, computers were very
 huge and costly. Additionally, there was no
@@ -17,8 +17,41 @@ literature, none of them has been adequate
 enough, and none of them in agreement with
 any of the others. 
 
-### Problem Statement
+This definition brings up two distinct features
+of distributed systems. The first one is that a
+distributed system is a collection of
+computing elements each being able to
+operate freely. The other feature is
+the abstraction in users believing they are
+dealing with a single system
 
+Studies have explained two benefits of the
+distributed systems. These are scalability
+and redundancy. Scalability, according to
+various researchers is the ability to add
+components into a system, redundancy, on the
+other hand, is the ability to reproduce the
+same results over time. 
+
+In order to build a fault-tolerant service in the
+distributed systems, data had to be into
+various servers. This process has been defined
+by researchers as replication
+
+
+Replication is an aspect of the distributed
+systems where data is copied at multiple
+locations (3). This copying of data ensures
+that this data is always available; secondly, it
+provides fault tolerance
+
+
+### Problem Statement
+- When a dsitributed system is implemented with a database, it was unable to survive crashes and certain data was missing or absent when user tried to access it.
+
+- No acknowledgement of missing data
+
+- In case of failure of one machine, whole system goes down  
 
 ### Property
 
