@@ -91,7 +91,7 @@ Longer processing time, increasing with number of servers
 
 ###
 The data engineers at Airbnb were taming the entropy of the massively complex network of cron that was running critical data processes
-
+and developer interfaces in Airflow evolved accordingly, leading to several unintentional limitations. For example, because Airflow was initially designed to impose a task dependency layer on top of existing cron jobs, there was no first-class support for sharing data between tasks. Additionally, writing and testing code required understanding the Airflow domain-specific language, running Airflow on your laptop, and a basic understanding of docker, virtualization, and the Airflow service architecture. In other words, writing data pipelines required users to understand the ins-and-outs of Airflow.
 
 ### Problem Statement 
 
