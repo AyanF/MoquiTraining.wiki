@@ -95,7 +95,7 @@ and developer interfaces in Airflow evolved accordingly, leading to several unin
 
 ### Problem Statement 
 
-### Versions
+### Versions & Features
 
 1. Airflow 1.0
 2. Airflow 2.0
@@ -112,7 +112,8 @@ Reduced CPU memory
 
 - REST API 
 
-DAG Serialization
+- DAG Serialization
+
 The new version has changed how the system server parses DAGs. In the previous version the WebServer and the Scheduler Component needed access to the DAG file. In the new version of Airflow, only the scheduler needs  access to the DAG file,the scheduler parsing DAGs only needs access to the Metadata Database, and the Web Server only needs access to Metadata. From this change we get:
 
 High availability for the scheduler
