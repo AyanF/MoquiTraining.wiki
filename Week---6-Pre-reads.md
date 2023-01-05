@@ -89,11 +89,26 @@ Longer processing time, increasing with number of servers
 
 ## Airflow 
 
-###
+### Origin 
+
 The data engineers at Airbnb were taming the entropy of the massively complex network of cron that was running critical data processes
-and developer interfaces in Airflow evolved accordingly, leading to several unintentional limitations. For example, because Airflow was initially designed to impose a task dependency layer on top of existing cron jobs, there was no first-class support for sharing data between tasks. Additionally, writing and testing code required understanding the Airflow domain-specific language, running Airflow on your laptop, and a basic understanding of docker, virtualization, and the Airflow service architecture. In other words, writing data pipelines required users to understand the ins-and-outs of Airflow.
+
+Airflow was started in October 2014 by Maxime Beauchemin at Airbnb. It was open source from the very first commit and officially brought under the Airbnb GitHub and announced in June 2015.
+
+When Airflow was first open-sourced by Airbnb in 2015, it took the data engineering community by storm, quickly becoming one of the most viral, widely-adopted open-source projects in the world.
+
+They weren’t working in the context of cloud data warehouses and didn’t have the luxury of standing up a greenfield stack
+
+And developer interfaces in Airflow evolved accordingly, leading to several unintentional limitations. For example, because Airflow was initially designed to impose a task dependency layer on top of existing cron jobs, there was no first-class support for sharing data between tasks. Additionally, writing and testing code required understanding the Airflow domain-specific language, running Airflow on your laptop, and a basic understanding of docker, virtualization, and the Airflow service architecture. In other words, writing data pipelines required users to understand the ins-and-outs of Airflow.
+
+What accounted for much of Airflow’s initial popularity was its promise of pipelines-as-code. Expressing ETL as source-controllable code now seems like table-stakes for a workflow management system, but coming off an era that was dominated by large, vertically-integrated ETL providers and entering an era defined by cloud-native workflows
+
+Tight feedback loops, doing code-driven workflow management in an open-source language was actually quite a disruptive proposition
+
 
 ### Problem Statement 
+
+Running multiple tasks in certain order while adding dependency and scheduling.
 
 ### Versions & Features
 
