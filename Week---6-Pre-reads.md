@@ -58,9 +58,7 @@ and should also respond despite node crash.
 - In case of failure of one machine, whole system goes down  
 
 ### Types
-- Active
-Many servers
-High resourde 
+- Active 
 
 - Passive
 One server
@@ -70,9 +68,18 @@ Late response in failure
 
 ### Property
 
+
 ### Use Case
 
 ### Constraints and Limitations
+Active - 
+High Resource Usage
+
+Passive - 
+Increased response time in case of failure
+
+Synchronous - 
+Longer processing time, increasing with number of servers
 
 ### Outcome
 
