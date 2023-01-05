@@ -96,8 +96,39 @@ and developer interfaces in Airflow evolved accordingly, leading to several unin
 ### Problem Statement 
 
 ### Versions
+
 1. Airflow 1.0
 2. Airflow 2.0
+
+- New UI 
+Search Filters
+Extra Information
+Auto Refresh
+
+- Redesigned Scheduler
+Delay in task pickup 
+Reduced delays  
+Reduced CPU memory
+
+- REST API 
+
+DAG Serialization
+The new version has changed how the system server parses DAGs. In the previous version the WebServer and the Scheduler Component needed access to the DAG file. In the new version of Airflow, only the scheduler needs  access to the DAG file,the scheduler parsing DAGs only needs access to the Metadata Database, and the Web Server only needs access to Metadata. From this change we get:
+
+High availability for the scheduler
+
+DAG versioning
+
+Faster DAG deployment
+
+Lazy DAG loading 
+
+Now the web server is stateless  
+
+- Python Decorators to define DAGs
+
+- Airflow 2.0. is not a monolithic. 
+It was split into its core and 61 provider packages. 
 
 ### Properties
 
