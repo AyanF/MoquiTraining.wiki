@@ -1,3 +1,5 @@
+## Replication Strategies
+
 ### The Story
 Since the inception of modern computers in
 1945, until about 1985, computers were very
@@ -84,3 +86,23 @@ Longer processing time, increasing with number of servers
 ### Outcome
 
 ### KT 
+
+## Airflow 
+
+###
+The data engineers at Airbnb were taming the entropy of the massively complex network of cron that was running critical data processes
+
+
+### Problem Statement 
+
+### Versions
+1. Airflow 1.0
+2. Airflow 2.0
+
+### Properties
+
+### Use Case
+
+### Limitation
+
+### Outcome
