@@ -110,6 +110,16 @@ Tight feedback loops, doing code-driven workflow management in an open-source la
 
 Running multiple tasks in certain order while adding dependency and scheduling.
 
+### What is Airflow 
+
+**Webserver**: A Flask server running with Gunicorn that serves the Airflow UI
+
+**Scheduler**: A Daemon responsible for scheduling jobs. This is a multi-threaded Python process that determines what tasks need to be run, when they need to be run, and where they are run.
+
+**Database**: A database where all DAG and task metadata are stored. This is typically a Postgres database, but MySQL, MsSQL, and SQLite are also supported.
+
+**Executor** : The mechanism for running tasks. An executor is running within the scheduler whenever Airflow is operational.
+
 ### Versions & Features
 
 1. Airflow 1.0
