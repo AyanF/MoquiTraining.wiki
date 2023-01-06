@@ -83,9 +83,10 @@ Increased response time in case of failure
 Synchronous - 
 Longer processing time, increasing with number of servers
 
-### Outcome
+#### Outcome
+Fault tolerant and highly available system
 
-### KT 
+#### KT 
 
 ## Airflow 
 
