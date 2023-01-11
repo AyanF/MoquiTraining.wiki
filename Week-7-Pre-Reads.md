@@ -105,12 +105,14 @@ First encodes then compares
 
 ### Features and Properties
 
-### Use Case
+### Applications
 - Spell Check
 - Search 
 
 ### Constraints
 
+Based on different types
+
 ### Outcome 
 
-###
+Able to store, match and index search.
