@@ -11,14 +11,46 @@ The Sanskrit study of phonetics is called Shiksha, refer to [Taittiriya Upanisha
 This early period of modern phonetics included the development of an influential phonetic alphabet based on articulatory positions by Alexander Melville Bell. Known as visible speech, it gained prominence as a tool in the oral education of deaf children
 
 ### Definition 
+A phonetic algorithm is an [algorithm](https://en.wikipedia.org/wiki/Algorithm) for indexing of words by their pronunciation
 
 ### Problem Statement
 
 ### Origin
+Soundex was developed by Robert C. Russell and Margaret King Odell and patented in 1918 and 1922. 
+
+To use the census soundex to locate information about a person, you must know his or her full name and the state or territory in which he or she lived at the time of the census. It is also helpful to know the full name of the head of the household in which the person lived because census takers recorded information under that name.
+
+The soundex is a coded surname (last name) index based on the way a surname sounds rather than the way it is spelled. Surnames that sound the same, but are spelled differently, like SMITH and SMYTH, have the same code and are filed together. The soundex coding system was developed so that you can find a surname even though it may have been recorded under various spellings.
+
+### Working 
+
+
+
+Number | Represents the Letters
+-- | --
+1 | B, F, P, V
+2 | C, G, J, K, Q, S, X, Z
+3 | D, T
+4 | L
+5 | M, N
+6 | R
+
+
 
 ### Types
+- Soundex
+- Daitch–Mokotoff Soundex
+- Cologne Phonetics
+- Metaphone & Double Metaphone
+- New York State Identification and Intelligence System
+- Matching Rating Approach
+- Caverphone
 
 ### Features and Properties
+
+### Use Case
+- Spell Check
+- Search 
 
 ### Constraints
 
