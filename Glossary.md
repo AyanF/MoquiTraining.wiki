@@ -14,6 +14,9 @@ Extract, transform and load
 
 Greenfield construction is the process of developing a new building or structure over a piece of land that has never been developed.
 
+##### homophonous
+same spelling different meaning 
+
 ##### ngram
  an n-gram is a contiguous sequence of n items from a given sample of text or speech
 
