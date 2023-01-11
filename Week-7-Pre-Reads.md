@@ -18,11 +18,11 @@ A phonetic algorithm is an [algorithm](https://en.wikipedia.org/wiki/Algorithm) 
 ### Origin
 Soundex was developed by Robert C. Russell and Margaret King Odell and patented in 1918 and 1922. 
 
-To use the census soundex to locate information about a person, you must know his or her full name and the state or territory in which he or she lived at the time of the census. It is also helpful to know the full name of the head of the household in which the person lived because census takers recorded information under that name.
+To use the census Soundex to locate information about a person, you must know his or her full name and the state or territory in which he or she lived at the time of the census. It is also helpful to know the full name of the head of the household in which the person lived because census takers recorded information under that name.
 
-The soundex is a coded surname (last name) index based on the way a surname sounds rather than the way it is spelled. Surnames that sound the same, but are spelled differently, like SMITH and SMYTH, have the same code and are filed together. The soundex coding system was developed so that you can find a surname even though it may have been recorded under various spellings.
+The Soundex is a coded surname (last name) index based on the way a surname sounds rather than the way it is spelled. Surnames that sound the same, but are spelled differently, like SMITH and SMYTH, have the same code and are filed together. The soundex coding system was developed so that you can find a surname even though it may have been recorded under various spellings.
 
-### Working 
+#### Working of Soundex 
 
 
 
@@ -36,10 +36,12 @@ Number | Represents the Letters
 6 | R
 
 
+Disregard the letters A, E, I, O, U, H, W, and Y.
+
+Smith and Smythe = S530
 
 ### Types
-- Soundex
-- Daitch–Mokotoff Soundex
+- Daitch–Mokotoff Soundex - 1985 by Jewish genealogists Gary Mokotoff and Randy Daitch
 - Cologne Phonetics
 - Metaphone & Double Metaphone
 - New York State Identification and Intelligence System
