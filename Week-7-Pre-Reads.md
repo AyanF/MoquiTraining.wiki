@@ -14,6 +14,7 @@ This early period of modern phonetics included the development of an influential
 A phonetic algorithm is an [algorithm](https://en.wikipedia.org/wiki/Algorithm) for indexing of words by their pronunciation
 
 ### Problem Statement
+Unable to find match of similar sounding word with different spellings.
 
 ### Origin
 Soundex was developed by Robert C. Russell and Margaret King Odell and patented in 1918 and 1922. 
