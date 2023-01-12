@@ -20,5 +20,7 @@ same spelling different meaning
 ##### ngram
  an n-gram is a contiguous sequence of n items from a given sample of text or speech
 
+An N-gram means a sequence of N words. So for example, “Medium blog” is a 2-gram (a bigram), “A Medium blog post” is a 4-gram, and “Write on Medium” is a 3-gram (trigram)
+
 
 
