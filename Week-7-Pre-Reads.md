@@ -1,7 +1,7 @@
 ### The Story
 
 #### To Address
-BSE AD Wakefit
+BSE AD 
 
 #### Phonetics 
 The first known phonetic studies were carried out as early as the 6th century BCE by Sanskrit grammarians.The scholar Pāṇini is among the most well known of these early investigators, whose grammar, written around 350 BCE, is influential in modern linguistics and still represents "the most complete generative grammar of any language yet written". His grammar formed the basis of modern linguistics and described several important phonetic principles
