@@ -8,6 +8,7 @@ A pile, heap or group of things, esp. such a pile or heap with its constituents 
 orderly fashion.
 
 ### Problem Statement
+We want the elements in specific order i.e. Last in first out.
 
 ### Origin
 
@@ -47,6 +48,7 @@ Klaus Samelson and Friedrich L. Bauer of Technical University Munich proposed th
 ### Applications 
 - Backtracking
 - Systematic memory management
+- Git Stash
 
 ### Outcome
 
