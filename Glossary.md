@@ -22,7 +22,7 @@ same spelling different meaning
 
 An N-gram means a sequence of N words. So for example, “Medium blog” is a 2-gram (a bigram), “A Medium blog post” is a 4-gram, and “Write on Medium” is a 3-gram (trigram)
 
-#### Paradigm
+##### Paradigm
 Example or pattern, typical example.
 
 
