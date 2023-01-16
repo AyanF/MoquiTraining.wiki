@@ -37,6 +37,21 @@ ALGOL 60 inspired many languages that followed it. Tony Hoare remarked: "Here is
 #### Stack
 Klaus Samelson and Friedrich L. Bauer of Technical University Munich proposed the idea of a stack in 1955 and filed a patent in 1957. In March 1988, by which time Samelson was deceased, Bauer received the IEEE Computer Pioneer Award for the invention of the stack principle. Similar concepts were developed, independently, by Charles Leonard Hamblin in the first half of 1954 and by Wilhelm Kämmerer in 1958.
 
+### Properties 
+- Follows First In Last Out Pattern
+
+### Constraints
+
+- Random access is not possible
+
+### Applications 
+- Backtracking
+- Systematic memory management
+
+### Outcome
+
+Implemented recursion 
+
 ### References
 The ALGOL Bulletin - http://archive.computerhistory.org/resources/text/algol/algol_bulletin/
 https://www.sigcis.org/files/A%20brief%20history.pdf
